@@ -14,7 +14,7 @@
 ## 🖤 About Me
 
 ```yaml
-Name: EmergingCreator-
+Name: EmergingCreator
 Role: Developer
 Interests:
   - Gaming
