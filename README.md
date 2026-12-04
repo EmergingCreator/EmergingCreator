@@ -1,222 +1,286 @@
 
 <!-- ===================================================== -->
-<!--                  MISSION CONTROL                       -->
+<!--                  SPACE INTRO                           -->
 <!-- ===================================================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06142E,45:087E8B,100:37E6D0&height=230&section=header&text=CHIRAG%20RAJ&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=AI%20%7C%20MACHINE%20LEARNING%20%7C%20FULL-STACK&descAlignY=57&descSize=17" width="100%" />
+<img src="assets/space-journey.gif" width="100%" alt="A cinematic journey through deep space" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=37E6D0&center=true&vCenter=true&width=750&lines=Exploring+the+Universe+of+Artificial+Intelligence;Building+Intelligent+Machine+Learning+Systems;Computer+Vision+%7C+NLP+%7C+Generative+AI;Turning+Ideas+into+Intelligent+Solutions" />
+# CHIRAG RAJ
 
-<br/>
+### AI & MACHINE LEARNING ENGINEER
 
-### Beyond the Limits of Intelligence.
+**Exploring the Universe. Building Intelligent Systems.**
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3500&pause=1200&color=65C9FF&center=true&vCenter=true&width=750&lines=Artificial+Intelligence+%26+Machine+Learning;Computer+Vision+%7C+Natural+Language+Processing;Multimodal+AI+%7C+Generative+AI;Turning+Ideas+Into+Intelligent+Systems" alt="Typing animation" />
 
 <br/>
 
 <a href="https://portfolio-ivory-three-55.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Universe-37E6D0?style=for-the-badge&logo=vercel&logoColor=white" />
+<img src="https://img.shields.io/badge/Portfolio-Explore-183B56?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/chirag-raj-b0a622360">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="mailto:creatoremerging@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact%20Me-0D9488?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/Email-Contact-334155?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=EmergingCreator&label=MISSION%20VISITORS&color=087E8B&style=flat-square" />
 
 </div>
 
 ---
 
 <!-- ===================================================== -->
-<!--                    ABOUT ME                            -->
+<!--                    ABOUT ME                             -->
 <!-- ===================================================== -->
 
 # 🌌 About Me
 
-<img align="right" width="280" src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" />
+Hey! I'm **Chirag Raj**, a Computer Science Engineering student passionate about Artificial Intelligence, Machine Learning, Data Analytics, and intelligent software systems.
 
-Hey! I'm **Chirag Raj**, a Computer Science Engineering student passionate about **Data Analytics, Machine Learning, Artificial Intelligence, and Generative AI**.
+I enjoy exploring how machines understand images, videos, language, and complex data.
 
-I enjoy building end-to-end projects that combine data analysis, machine learning, deep learning, LLMs, and modern web technologies to turn ideas into practical applications.
+My work focuses on combining machine learning models, deep learning architectures, computer vision, NLP, and modern application development to build practical AI-powered solutions.
 
-Currently exploring:
+### Current Exploration
 
 - 🤖 Machine Learning and Deep Learning
-- 👁️ Computer Vision
+- 👁️ Computer Vision and Video Understanding
 - 🧠 Natural Language Processing
+- 🌌 Multimodal AI and Vision-Language Models
 - ✨ Generative AI and RAG
-- 🔭 Multimodal AI
-- ⚙️ Full-Stack AI Applications
+- ⚙️ AI-powered Full-Stack Applications
+- 🚀 Intelligent Robotics
 
-My goal is to build intelligent systems that solve real-world problems and push the boundaries of technology.
-
-<br clear="right"/>
+**My vision:** Build intelligent systems that can understand the world and solve meaningful problems.
 
 ---
 
 <!-- ===================================================== -->
-<!--                  MISSION STATISTICS                    -->
+<!--                  MISSION STATISTICS                     -->
 <!-- ===================================================== -->
 
 # 🚀 Mission Statistics
 
 <div align="center">
 
-| Mission Metric | Achievement |
-|:---:|:---:|
-| 🚀 Projects Completed | 10+ |
-| 📊 Rows of Data Analysed | 1M+ |
-| 🎯 Best Model Accuracy | 96% |
-| 🏅 Certifications | 2+ |
+| Projects | Data Analysed | Best Model Accuracy | Certifications |
+|:---:|:---:|:---:|:---:|
+| **10+** | **1M+ Rows** | **96%** | **2+** |
 
 </div>
+
+<sub>Portfolio figures. Model accuracy is specific to an individual project and dataset.</sub>
 
 ---
 
 <!-- ===================================================== -->
-<!--                 AI RESEARCH LAB                         -->
+<!--                 TECHNOLOGY UNIVERSE                      -->
 <!-- ===================================================== -->
 
-# 🧪 AI Research Laboratory
+# 🧪 Technology Universe
 
-### 📊 Data Analytics
+### Programming Languages
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=python,mysql" />
+<img src="https://skillicons.dev/icons?i=python,js,html,css" />
 </p>
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+### Data Analytics
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=mysql" />
+</p>
+
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=plotly&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 
-### 🤖 Machine Learning & Deep Learning
+### Machine Learning & Deep Learning
 
 <p align="left">
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn" />
 </p>
 
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![NLP](https://img.shields.io/badge/NLP-087E8B?style=flat-square)
-![Deep Learning](https://img.shields.io/badge/Deep%20Learning-6C63FF?style=flat-square)
-![Computer Vision](https://img.shields.io/badge/Computer%20Vision-0D9488?style=flat-square)
+![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat-square)
+![ResNet](https://img.shields.io/badge/ResNet-087E8B?style=flat-square)
+![CLIP](https://img.shields.io/badge/CLIP-412991?style=flat-square)
+![Computer Vision](https://img.shields.io/badge/Computer%20Vision-1565C0?style=flat-square)
+![NLP](https://img.shields.io/badge/NLP-00897B?style=flat-square)
 
-### ✨ Generative AI & LLMs
+### Generative AI & LLMs
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white)
+<p align="left">
+<img src="https://skillicons.dev/icons?i=fastapi" />
+</p>
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![Transformers](https://img.shields.io/badge/Transformers-FFB000?style=flat-square)
 ![RAG](https://img.shields.io/badge/RAG-087E8B?style=flat-square)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-5A45FF?style=flat-square)
 ![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
 
-### 🌐 Full-Stack Development
+### Full-Stack Development & Tools
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,javascript,react,nodejs,express,mongodb,fastapi,git,github" />
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,git,github,vscode" />
 </p>
 
-![REST API](https://img.shields.io/badge/REST%20APIs-009688?style=flat-square)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-
 ---
 
 <!-- ===================================================== -->
-<!--                   ACTIVE MISSIONS                      -->
+<!--                    PROJECTS                             -->
 <!-- ===================================================== -->
 
-# 🛰️ Active Missions — Featured Projects
+# 🛰️ Projects Across the Universe
 
-### 01. Titanic Survival Prediction
+A collection of AI, machine learning, computer vision, analytics, and full-stack projects.
 
-**Mission:** Machine Learning Prediction System
+## 01. Intelligent Video Understanding & Search System
 
-An end-to-end machine learning application that predicts passenger survival using demographic and travel-related features, with data analysis, feature engineering, model training, and a deployed prediction interface.
+**Domain:** Computer Vision · Multimodal AI
 
-**Technology:**
+An intelligent video analysis and search system that detects and tracks people, extracts visual attributes, and retrieves relevant video moments through natural-language queries.
 
-`Python` `Pandas` `NumPy` `Scikit-learn` `React` `FastAPI`
+**Core Technologies**
 
----
+`Python` `YOLO` `OpenCV` `Person Attribute Recognition` `CLIP` `PyTorch` `FastAPI`
 
-### 02. Titanic Survival Dashboard
-
-**Mission:** Interactive Data Analytics
-
-An interactive Power BI dashboard that analyses passenger survival patterns across gender, age, passenger class, fare, and other demographic factors using DAX and data transformation.
-
-**Technology:**
-
-`Power BI` `DAX` `Power Query` `Data Analysis` `Data Visualization`
+**Key Features**
+- Person detection and tracking.
+- Person attribute recognition.
+- Text-based semantic video search.
+- Timestamp-based result retrieval.
+- Video navigation to matching moments.
 
 ---
 
-### 03. THE KIDS Pre School
+## 02. AgriSense AI
 
-**Mission:** Responsive Web Development
+**Domain:** Multimodal AI · Agriculture
 
-A responsive preschool website designed to showcase the school, its programs, facilities, activities, and important information for parents and visitors.
+An AI project exploring image and text understanding for agricultural applications using deep learning and vision-language models.
 
-**Technology:**
+**Core Technologies**
 
-`HTML` `CSS` `JavaScript` `Responsive Design` `Web Development`
-
----
-
-### 04. AI PDF Assistant
-
-**Mission:** Intelligent Document Question Answering
-
-An AI-powered PDF assistant that allows users to upload documents and ask questions using document retrieval, embeddings, and large language models.
-
-**Technology:**
-
-`Python` `LangChain` `RAG` `LLMs` `ChromaDB` `FastAPI` `React`
+`Python` `PyTorch` `ResNet` `CLIP` `Computer Vision` `NLP`
 
 ---
 
-### 05. AI Content Assistant
+## 03. AI PDF Assistant — PaperIQ
 
-**Mission:** Generative AI Application
+**Domain:** Generative AI · RAG
 
-An AI-powered content assistant built using modern language model technologies to generate and assist with content creation.
+An AI-powered document assistant that allows users to upload PDF documents and ask questions using retrieval-augmented generation.
 
-**Technology:**
+**Core Technologies**
 
-`Python` `LangChain` `LLMs` `TensorFlow` `Ollama` `Groq`
+`Python` `LangChain` `RAG` `ChromaDB` `Embeddings` `FastAPI` `React`
+
+**Key Features**
+- PDF document processing.
+- Text extraction and chunking.
+- Vector embeddings and semantic retrieval.
+- Context-aware question answering.
 
 ---
 
-### 06. Customer Churn Agent
+## 04. Customer Churn Prediction
 
-**Mission:** Machine Learning & AI Analytics
+**Domain:** Machine Learning · Data Analytics
 
-A customer churn prediction project focused on identifying customers who may leave a service using machine learning and data-driven analysis.
+A machine learning project focused on understanding customer behaviour and predicting customer churn through data analysis and model training.
 
-**Technology:**
+**Core Technologies**
 
-`Python` `Pandas` `Scikit-learn` `Airflow` `MLflow` `DVC` `Agentic AI`
+`Python` `Pandas` `Scikit-learn` `Random Forest` `MLflow` `DVC` `Airflow`
+
+---
+
+## 05. Natural Language Object Detection
+
+**Domain:** Computer Vision · NLP
+
+An experimental system combining natural-language understanding with object detection to connect text descriptions and visual information.
+
+**Core Technologies**
+
+`Python` `YOLO` `RegNet` `LSTM` `Deep Learning`
+
+---
+
+## 06. Custom Garbage Detection
+
+**Domain:** Computer Vision · Object Detection
+
+A custom object detection project designed to identify multiple waste categories from images.
+
+**Core Technologies**
+
+`Python` `YOLO` `OpenCV` `Deep Learning`
+
+---
+
+## 07. Titanic Survival Prediction
+
+**Domain:** Machine Learning
+
+A machine learning project involving exploratory data analysis, feature engineering, model training, and passenger survival prediction.
+
+**Core Technologies**
+
+`Python` `Pandas` `NumPy` `Scikit-learn`
+
+---
+
+## 08. Titanic Survival Dashboard
+
+**Domain:** Data Analytics · Visualization
+
+An interactive dashboard for analysing passenger survival patterns and exploring relationships between demographic and travel-related variables.
+
+**Core Technologies**
+
+`Power BI` `DAX` `Power Query` `Data Analytics`
+
+---
+
+## 09. AI Content Assistant
+
+**Domain:** Generative AI
+
+An AI-powered content assistant exploring language-model-based content generation and application development.
+
+**Core Technologies**
+
+`Python` `LangChain` `LLMs` `Groq` `Ollama`
+
+---
+
+## 10. Jodiva — Digital Wedding Website
+
+**Domain:** Full-Stack Development
+
+A digital wedding invitation platform for creating personalized wedding websites with images, custom music, event details, and guest experiences.
+
+**Core Technologies**
+
+`React` `Node.js` `Express` `MongoDB` `Cloudinary`
 
 ---
 
 <div align="center">
 
 <a href="https://portfolio-ivory-three-55.vercel.app/">
-  <img src="https://img.shields.io/badge/EXPLORE%20MORE-View%20All%20Projects-087E8B?style=for-the-badge&logo=vercel&logoColor=white" />
+<img src="https://img.shields.io/badge/EXPLORE-More%20Projects-183B56?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 
 </div>
@@ -224,7 +288,47 @@ A customer churn prediction project focused on identifying customers who may lea
 ---
 
 <!-- ===================================================== -->
-<!--                    EDUCATION                           -->
+<!--                   GITHUB TELEMETRY                      -->
+<!-- ===================================================== -->
+
+# 📡 GitHub Telemetry
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=EmergingCreator&show_icons=true&hide_border=true&bg_color=081426&title_color=65C9FF&icon_color=65C9FF&text_color=FFFFFF" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EmergingCreator&layout=compact&hide_border=true&bg_color=081426&title_color=65C9FF&text_color=FFFFFF" />
+
+<br/><br/>
+
+<img width="65%" src="https://streak-stats.demolab.com?user=EmergingCreator&hide_border=true&background=081426&ring=65C9FF&fire=8B9DFF&currStreakLabel=65C9FF&sideLabels=FFFFFF&dates=9CA3AF" />
+
+</div>
+
+---
+
+# 🌠 Journey Through Contributions
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=EmergingCreator&bg_color=081426&color=65C9FF&line=5478A8&point=FFFFFF&area=true&hide_border=true" width="100%" />
+
+</div>
+
+---
+
+# 🐍 Contribution Trail
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/EmergingCreator/EmergingCreator/output/snake.svg" alt="GitHub contribution animation" width="100%" />
+
+</div>
+
+---
+
+<!-- ===================================================== -->
+<!--                 EDUCATION & CERTIFICATES                -->
 <!-- ===================================================== -->
 
 # 🎓 Education
@@ -235,108 +339,48 @@ Bhabha University, Bhopal
 
 ---
 
-<!-- ===================================================== -->
-<!--                   CERTIFICATIONS                       -->
-<!-- ===================================================== -->
-
 # 🏅 Certifications
 
-<div align="center">
-
-| Certification | Platform |
-|:---|:---:|
-| Python (Basic) Certificate | HackerRank |
-| SQL (Basic) Certificate | HackerRank |
-| SQL (Intermediate) Certificate | HackerRank |
-
-</div>
+- HackerRank — Python Basic
+- HackerRank — SQL Basic
+- HackerRank — SQL Intermediate
 
 ---
 
 <!-- ===================================================== -->
-<!--                  GITHUB TELEMETRY                      -->
+<!--                     CONTACT                              -->
 <!-- ===================================================== -->
 
-# 📡 GitHub Mission Telemetry
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=EmergingCreator&show_icons=true&hide_border=true&bg_color=06142E&title_color=37E6D0&icon_color=37E6D0&text_color=FFFFFF&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EmergingCreator&layout=compact&hide_border=true&bg_color=06142E&title_color=37E6D0&text_color=FFFFFF" />
-
-<br/><br/>
-
-<img width="65%" src="https://streak-stats.demolab.com?user=EmergingCreator&theme=dark&hide_border=true&background=06142E&ring=37E6D0&fire=37E6D0&currStreakLabel=37E6D0" />
-
-</div>
-
----
-
-# 🌠 Contribution Galaxy
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=EmergingCreator&bg_color=06142E&color=37E6D0&line=0D9488&point=FFFFFF&area=true&hide_border=true" width="100%" />
-
-</div>
-
----
-
-<!-- ===================================================== -->
-<!--                DEEP SPACE CONTRIBUTIONS                -->
-<!-- ===================================================== -->
-
-# 🐍 Deep Space Contribution Trail
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/EmergingCreator/EmergingCreator/output/snake.svg" alt="GitHub Contribution Snake" width="100%" />
-
-</div>
-
----
-
-<!-- ===================================================== -->
-<!--                    CONTACT                             -->
-<!-- ===================================================== -->
-
-# 🌍 Find Me Across the Universe
+# 🌍 Across the Universe
 
 <div align="center">
 
 <a href="https://portfolio-ivory-three-55.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-37E6D0?style=for-the-badge&logo=vercel&logoColor=black" />
+<img src="https://img.shields.io/badge/Portfolio-Explore-183B56?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 
 <a href="https://www.linkedin.com/in/chirag-raj-b0a622360">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 <a href="https://github.com/EmergingCreator">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 <a href="mailto:creatoremerging@gmail.com">
-  <img src="https://img.shields.io/badge/Email-37E6D0?style=for-the-badge&logo=gmail&logoColor=black" />
+<img src="https://img.shields.io/badge/Email-Contact-334155?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <br/><br/>
 
-**Have a dataset, an idea, or an interesting problem? Let's build something intelligent!**
+**Let's explore new ideas and build something extraordinary.**
 
-📧 creatoremerging@gmail.com
+### EXPLORE · INNOVATE · BUILD
 
-</div>
+<br/>
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:081426,50:102B49,100:1B4965&height=120&section=footer" width="100%" />
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:37E6D0,50:087E8B,100:06142E&height=120&section=footer" width="100%" />
-
-### ✨ Keep Exploring. Keep Building. Keep Innovating.
-
-<sub>© Chirag Raj | Exploring the Universe of Artificial Intelligence</sub>
+<sub>© Chirag Raj · Exploring the Universe of Artificial Intelligence</sub>
 
 </div>
