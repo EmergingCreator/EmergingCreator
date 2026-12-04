@@ -90,3 +90,9 @@ Status: Leveling up 🚀
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9D4EDD,50:4B0082,100:090014&height=120&section=footer" width="100%" />
 
 </div>
+
+<h2 align="center">🐍 My Contributions</h2>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/EmergingCreator/EmergingCreator/output/snake.svg" width="100%" />
+</div>
